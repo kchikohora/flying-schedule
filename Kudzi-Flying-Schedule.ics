@@ -6,57 +6,27 @@ METHOD:PUBLISH
 X-WR-CALNAME:Kudzi's Flying Schedule
 X-WR-CALDESC:Kudzi's Ryanair flying schedule
 BEGIN:VEVENT
-UID:20261130-flying@kudzi-roster
-DTSTART:20261130T144500Z
-DTEND:20261130T233000Z
-SUMMARY:✈️ FR4080/4093 — Alicante
-DESCRIPTION:Leave home: ~14:45 GMT\nCheck-in: 15:45 GMT\n\nFR4080 Newcastle → Alicante\nDep: 16:30 GMT | Arr: 19:25 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4080\n\nFR4093 Alicante → Newcastle\nDep: 20:00 GMT | Arr: 23:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4093\n\nHome around ~00:00 GMT (01 Dec)\n2 sectors today
-URL:https://www.flightradar24.com/data/flights/fr4080
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201-hsby@kudzi-roster
-DTSTART:20261201T113000Z
-DTEND:20261201T213000Z
-SUMMARY:🏠 Home Standby — on call until 21:30 GMT
-DESCRIPTION:On call from home — standby until 21:30 GMT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-office@kudzi-roster
-DTSTART:20261202T093000Z
-DTEND:20261202T173000Z
-SUMMARY:📋 Office Day — Newcastle (09:30–17:30 GMT)
-DESCRIPTION:Newcastle\n09:30–17:30 GMT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203-flying@kudzi-roster
-DTSTART:20261203T054500Z
-DTEND:20261203T143000Z
-SUMMARY:✈️ FR4080/4079 — Alicante
-DESCRIPTION:Leave home: ~05:45 GMT\nCheck-in: 06:45 GMT\n\nFR4080 Newcastle → Alicante\nDep: 07:30 GMT | Arr: 10:25 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4080\n\nFR4079 Alicante → Newcastle\nDep: 11:00 GMT | Arr: 14:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4079\n\nHome around ~15:00 GMT\n2 sectors today
-URL:https://www.flightradar24.com/data/flights/fr4080
-END:VEVENT
-BEGIN:VEVENT
 UID:20261204-flying@kudzi-roster
 DTSTART:20261204T041500Z
-DTEND:20261204T143500Z
+DTEND:20261204T151200Z
 SUMMARY:✈️ FR17/16/460/461 — Dublin + Bergamo
-DESCRIPTION:🌅 Up at ~03:30 GMT\nLeave home: ~04:15 GMT\nCheck-in: 05:15 GMT\n\nFR17 Newcastle → Dublin\nDep: 06:00 GMT | Arr: 07:05 GMT\nTrack: https://www.flightradar24.com/data/flights/fr17\n\nFR16 Dublin → Newcastle\nDep: 07:30 GMT | Arr: 08:40 GMT\nTrack: https://www.flightradar24.com/data/flights/fr16\n\nFR460 Newcastle → Bergamo (Milan)\nDep: 09:05 GMT | Arr: 11:20 GMT\nTrack: https://www.flightradar24.com/data/flights/fr460\n\nFR461 Bergamo (Milan) → Newcastle\nDep: 11:45 GMT | Arr: 14:05 GMT\nTrack: https://www.flightradar24.com/data/flights/fr461\n\nHome around ~15:05 GMT\n4 sectors today
+DESCRIPTION:🌅 Up at ~03:30 GMT\nLeave home: ~04:15 GMT\nCheck-in: 05:15 GMT\n\nFR17 Newcastle → Dublin\nDep: 05:59 GMT | Arr: 07:11 GMT\nTrack: https://www.flightradar24.com/data/flights/fr17\n\nFR16 Dublin → Newcastle\nDep: 07:45 GMT | Arr: 08:50 GMT\nTrack: https://www.flightradar24.com/data/flights/fr16\n\nFR460 Newcastle → Bergamo (Milan)\nDep: 09:22 GMT | Arr: 11:43 GMT\nTrack: https://www.flightradar24.com/data/flights/fr460\n\nFR461 Bergamo (Milan) → Newcastle\nDep: 12:28 GMT | Arr: 14:42 GMT\nTrack: https://www.flightradar24.com/data/flights/fr461\n\nHome around ~15:42 GMT\n4 sectors today
 URL:https://www.flightradar24.com/data/flights/fr17
 END:VEVENT
 BEGIN:VEVENT
 UID:20261206-flying@kudzi-roster
 DTSTART:20261206T121000Z
-DTEND:20261206T210500Z
+DTEND:20261206T205900Z
 SUMMARY:✈️ FR2340/2260 — Faro (Worked Day Off)
-DESCRIPTION:Leave home: ~12:10 GMT\nCheck-in: 13:10 GMT\n\nFR2340 Newcastle → Faro\nDep: 13:55 GMT | Arr: 17:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr2340\n\nFR2260 Faro → Newcastle\nDep: 17:25 GMT | Arr: 20:35 GMT\nTrack: https://www.flightradar24.com/data/flights/fr2260\n\nHome around ~21:35 GMT\n💰 Worked day off\n2 sectors today
+DESCRIPTION:Leave home: ~12:10 GMT\nCheck-in: 13:10 GMT\n\nFR2340 Newcastle → Faro\nDep: 13:50 GMT | Arr: 16:39 GMT\nTrack: https://www.flightradar24.com/data/flights/fr2340\n\nFR2260 Faro → Newcastle\nDep: 17:15 GMT | Arr: 20:29 GMT\nTrack: https://www.flightradar24.com/data/flights/fr2260\n\nHome around ~21:29 GMT\n💰 Worked day off\n2 sectors today
 URL:https://www.flightradar24.com/data/flights/fr2340
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207-flying@kudzi-roster
 DTSTART:20261207T114000Z
-DTEND:20261207T231500Z
+DTEND:20261207T231200Z
 SUMMARY:✈️ FR414/415 — Lanzarote
-DESCRIPTION:Leave home: ~11:40 GMT\nCheck-in: 12:40 GMT\n\nFR414 Newcastle → Lanzarote\nDep: 13:25 GMT | Arr: 17:50 GMT\nTrack: https://www.flightradar24.com/data/flights/fr414\n\nFR415 Lanzarote → Newcastle\nDep: 18:25 GMT | Arr: 22:45 GMT\nTrack: https://www.flightradar24.com/data/flights/fr415\n\nHome around ~23:45 GMT\n2 sectors today
+DESCRIPTION:Leave home: ~11:40 GMT\nCheck-in: 12:40 GMT\n\nFR414 Newcastle → Lanzarote\nDep: 13:20 GMT | Arr: 17:28 GMT\nTrack: https://www.flightradar24.com/data/flights/fr414\n\nFR415 Lanzarote → Newcastle\nDep: 18:21 GMT | Arr: 22:42 GMT\nTrack: https://www.flightradar24.com/data/flights/fr415\n\nHome around ~23:42 GMT\n2 sectors today
 URL:https://www.flightradar24.com/data/flights/fr414
 END:VEVENT
 BEGIN:VEVENT
@@ -72,6 +42,14 @@ DTSTART:20261209T083000Z
 DTEND:20261209T173000Z
 SUMMARY:📋 Office Day — Newcastle (08:30–17:30 GMT)
 DESCRIPTION:Newcastle\n08:30–17:30 GMT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-flying@kudzi-roster
+DTSTART:20261210T054500Z
+DTEND:20261210T143000Z
+SUMMARY:✈️ FR4080/4079 — Alicante (Worked Day Off)
+DESCRIPTION:Leave home: ~05:45 GMT\nCheck-in: 06:45 GMT\n\nFR4080 Newcastle → Alicante\nDep: 07:30 GMT | Arr: 10:25 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4080\n\nFR4079 Alicante → Newcastle\nDep: 11:00 GMT | Arr: 14:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4079\n\nHome around ~15:00 GMT\n💰 Worked day off\n2 sectors today
+URL:https://www.flightradar24.com/data/flights/fr4080
 END:VEVENT
 BEGIN:VEVENT
 UID:20261214-flying@kudzi-roster
@@ -133,12 +111,11 @@ SUMMARY:📋 Office Day — Newcastle (08:30–17:30 GMT)
 DESCRIPTION:Newcastle\n08:30–17:30 GMT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-flying@kudzi-roster
-DTSTART:20261224T043500Z
-DTEND:20261224T115000Z
-SUMMARY:✈️ FR460/461 — Bergamo
-DESCRIPTION:🌅 Up at ~03:50 GMT\nLeave home: ~04:35 GMT\nCheck-in: 05:35 GMT\n\nFR460 Newcastle → Bergamo (Milan)\nDep: 06:20 GMT | Arr: 08:35 GMT\nTrack: https://www.flightradar24.com/data/flights/fr460\n\nFR461 Bergamo (Milan) → Newcastle\nDep: 09:00 GMT | Arr: 11:20 GMT\nTrack: https://www.flightradar24.com/data/flights/fr461\n\nHome around ~12:20 GMT\n2 sectors today
-URL:https://www.flightradar24.com/data/flights/fr460
+UID:20261224-hsby@kudzi-roster
+DTSTART:20261224T030000Z
+DTEND:20261224T150000Z
+SUMMARY:🏠 Home Standby — on call until 15:00 GMT
+DESCRIPTION:On call from home — standby until 15:00 GMT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-al@kudzi-roster
@@ -146,6 +123,71 @@ DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🏖️ Annual Leave
 DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-al@kudzi-roster
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🏖️ Annual Leave
+DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-al@kudzi-roster
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🏖️ Annual Leave
+DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-al@kudzi-roster
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🏖️ Annual Leave
+DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-al@kudzi-roster
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🏖️ Annual Leave
+DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-al@kudzi-roster
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🏖️ Annual Leave
+DESCRIPTION:1 day annual leave
+END:VEVENT
+BEGIN:VEVENT
+UID:20261130-flying@kudzi-roster
+DTSTART:20261130T144500Z
+DTEND:20261130T233000Z
+SUMMARY:✈️ FR4080/4093 — Alicante
+DESCRIPTION:Leave home: ~14:45 GMT\nCheck-in: 15:45 GMT\n\nFR4080 Newcastle → Alicante\nDep: 16:30 GMT | Arr: 19:25 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4080\n\nFR4093 Alicante → Newcastle\nDep: 20:00 GMT | Arr: 23:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4093\n\nHome around ~00:00 GMT (01 Dec)\n2 sectors today
+URL:https://www.flightradar24.com/data/flights/fr4080
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201-hsby@kudzi-roster
+DTSTART:20261201T113000Z
+DTEND:20261201T213000Z
+SUMMARY:🏠 Home Standby — on call until 21:30 GMT
+DESCRIPTION:On call from home — standby until 21:30 GMT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202-office@kudzi-roster
+DTSTART:20261202T093000Z
+DTEND:20261202T173000Z
+SUMMARY:📋 Office Day — Newcastle (09:30–17:30 GMT)
+DESCRIPTION:Newcastle\n09:30–17:30 GMT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-flying@kudzi-roster
+DTSTART:20261203T054500Z
+DTEND:20261203T143000Z
+SUMMARY:✈️ FR4080/4079 — Alicante
+DESCRIPTION:Leave home: ~05:45 GMT\nCheck-in: 06:45 GMT\n\nFR4080 Newcastle → Alicante\nDep: 07:30 GMT | Arr: 10:25 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4080\n\nFR4079 Alicante → Newcastle\nDep: 11:00 GMT | Arr: 14:00 GMT\nTrack: https://www.flightradar24.com/data/flights/fr4079\n\nHome around ~15:00 GMT\n2 sectors today
+URL:https://www.flightradar24.com/data/flights/fr4080
 END:VEVENT
 BEGIN:VEVENT
 UID:20261120-hsby@kudzi-roster
@@ -651,27 +693,6 @@ DESCRIPTION:🌅 Up at ~03:30 BST\nLeave home: ~04:15 BST\nCheck-in: 05:15 BST\n
 URL:https://www.flightradar24.com/data/flights/fr460
 END:VEVENT
 BEGIN:VEVENT
-UID:20261229-al@kudzi-roster
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:🏖️ Annual Leave
-DESCRIPTION:1 day annual leave
-END:VEVENT
-BEGIN:VEVENT
-UID:20261230-al@kudzi-roster
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:🏖️ Annual Leave
-DESCRIPTION:1 day annual leave
-END:VEVENT
-BEGIN:VEVENT
-UID:20261231-al@kudzi-roster
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:🏖️ Annual Leave
-DESCRIPTION:1 day annual leave
-END:VEVENT
-BEGIN:VEVENT
 UID:20260814-flying@kudzi-roster
 DTSTART:20260814T032500Z
 DTEND:20260814T123500Z
@@ -910,13 +931,6 @@ BEGIN:VEVENT
 UID:20260223-al@kudzi-roster
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
-SUMMARY:🏖️ Annual Leave
-DESCRIPTION:1 day annual leave
-END:VEVENT
-BEGIN:VEVENT
-UID:20261228-al@kudzi-roster
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
 SUMMARY:🏖️ Annual Leave
 DESCRIPTION:1 day annual leave
 END:VEVENT
@@ -1355,13 +1369,6 @@ DTEND:20260618T103500Z
 SUMMARY:✈️ FR460/461 — Bergamo (Milan)
 DESCRIPTION:🌅 Up at ~03:30 BST\nLeave home: ~04:15 BST\nCheck-in: 05:15 BST\n\nFR460 Newcastle → Bergamo (Milan)\nDep: 06:00 BST | Arr: 08:15 BST\nTrack: https://www.flightradar24.com/data/flights/fr460\n\nFR461 Bergamo (Milan) → Newcastle\nDep: 08:40 BST | Arr: 11:05 BST\nTrack: https://www.flightradar24.com/data/flights/fr461\n\nHome around ~12:05 BST\n2 sectors today
 URL:https://www.flightradar24.com/data/flights/fr460
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101-pattern@kudzi-roster
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:🌅 Early Shift
-DESCRIPTION:Roster not published yet\nExpected early departure (~06:00)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104-pattern@kudzi-roster
